@@ -1,8 +1,7 @@
-### <div><p>[Home](Home)</p></div>
+### <h4>[Home](Home)</h4>
 
-### <p>[What is this](What-is-this)</p>
+### <h4>[What is this](What-is-this)</h4>
 
-### <p>[User Stories](User-Stories)</p>
+### <h4>User Stories](User-Stories)</h4>
 
-### <p>[Let's talk deliverables](Let's-talk-deliverables)</p>
-
+### <h4>[Let's talk deliverables](Let's-talk-deliverables)</h4>
