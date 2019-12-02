@@ -4,4 +4,4 @@
 
 ### <h4>[User Stories](User-Stories)</h4>
 
-### <h4>[Let's talk deliverables](Let's-talk-deliverables)</h4>
+### <h4>[Speaking of deliverables](Speaking-of-deliverables)</h4>
